@@ -1,4 +1,4 @@
-## ECS  
+## Example  
 
 Vin ecs is inspired by a lot of different ecs, mainly bevy ecs and entt.  
 Example code, namespace and some other things are omited for simplicity :  
