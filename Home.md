@@ -4,14 +4,14 @@ You can then add module, etc..
   
 example :  
 ```cpp
-class TestApp : public Vin::Application {};
+class App : public Vin::Application {};
 
 Vin::Application* Vin::CreateApp() {
 	Vin::Logger::AddDefaultLogOutputStream();
 
 	Vin::ApplicationInfo info{};
 
-	info.name = "Application test";
+	info.name = "My Application";
 
 	return new App{ info };
 }
